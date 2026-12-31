@@ -2,27 +2,31 @@
 
 <html lang="ja-JP">
     <head>
+        <meta charset="UTF-8">
         <title>魔境へようこそ</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/HP/resource/common.css">
+        <link rel="stylesheet" href="/HP/resource/common_sp.css">
+        <link rel="stylesheet" href="/HP/resource/menu_sub.css">
         <link rel="icon" href="/HP/resource/favicon.png">
-        <link rel="stylesheet" href="resource/menu_sub.css">
         <style>
-            a#blog
+            #blog, #blog_home
             {
                 background-color: aquamarine;
-                border: solid 1px grey;
-                border-top: 0px;
+                border: 0px;
             }
         </style>
     </head>
     <body>
-        <div id="menu" style="display: inline;"></div>
-        <div id="menu_sub" style="display: inline;"></div>
+        <div id="header">
+            <div id="menu" class="menu"></div>
+            <div id="menu_sub" class="menu_sub"></div>
+        </div>
         <div id="main_content">
             <h1>魔境へようこそ</h1>
-            <div style="padding-top: 10px; padding-left: 10px;" id="main">
+            <div id="main">
                 日本語へたくそが書く超雑な日記<br>
-                ただし、内容は政治的なものや強めの思想を多く含む<br>
+                また、内容は政治的なものや強めの思想を多く含む<br>
                 <br>
                 <noscript>
                     <span style="color: orange;">
@@ -30,23 +34,39 @@
                         javascriptを有効化してください！
                     </span>
                 </noscript>
-                <div>
-                    <div style="padding-left: 10px;" id="latest1"></div>
-                    <div style="padding-left: 10px;" id="latest2"></div>
-                    <div style="padding-left: 10px;" id="latest3"></div>
-                    <div style="padding-left: 10px;" id="latest4"></div>
-                    <div style="padding-left: 10px;" id="latest5"></div>
-                    <div style="padding-left: 10px;" id="latest6"></div>
-                    <div style="padding-left: 10px;" id="latest7"></div>
-                    <div style="padding-left: 10px;" id="latest8"></div>
-                    <div style="padding-left: 10px;" id="latest9"></div>
-                    <div style="padding-left: 10px;" id="latest10"></div>
-                </div>
+                <div id="latest"></div>
                 <br>
             </div>
         </div>
-        <noscript>
-            <center>
+        <div id="footer" translate="no">
+            <noscript>
+                <style>
+                    a#home
+                    {
+                        background-color: aqua;
+                        color: black;
+                    }
+
+                    a:hover#home
+                    {
+                        background-color: cornflowerblue;
+                        color: orange;
+                    }
+
+                    a#about_me
+                    {
+                        background-color: aquamarine;
+                        color: orangered;
+                        border: solid 1px grey;
+                        border-top: 0px;
+                    }
+
+                    a:hover#about_me
+                    {
+                        background-color: cornflowerblue;
+                        color: orange;
+                    }
+                </style>
                 以下は現代のJavaScriptが使えない人向けです<br>
                 勝手に使ってください<br>
                 <br>
@@ -57,13 +77,13 @@
                     <a href="/HP/link.html" class="menu" id="link">SNSへのリンク</a>
                     <a href="/HP/menu.html" class="menu" id="menu">よくわかんない他のやつら</a>
                 </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
-            </center>
-        </noscript>
-        <div id="footer" style="display: inline;"></div>
+                <div class="Copyrights">Copyrights 2027 pptx2015, All rights reserved.</div>
+            </noscript>
+            <div class="Copyrights"></div>
+        </div>
     </body>
     <script src="resource/time_zone.js"></script>
-    <script src="resource/fetch.js"></script>
+    <script src="/HP/resource/fetch.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@latest"></script>
     <script>
         Client = supabase.createClient("https://pnphgrrdxktvklvvttgy.supabase.co", "sb_publishable_Pzfhf6ual5l3CMxwESMEbg_h1CxdoeU");
@@ -71,23 +91,23 @@
         async function set_Base(set_Contents)
         {
             n = 0;
-            console.log(set_Contents.length)
+            content_full = ""
+            
+            document.getElementById("latest").innerHTML += "新しい順 (最大10件)<br>"
             if(set_Contents.length == 0)
             {
-                document.getElementById("latest1").innerHTML = "読めるものが何もないよ！"
-                return
+                document.getElementById("latest").innerHTML += "<div style=\"padding-top: 30px\">読めるものが何もないよ！<div>";
+                return;
             }
             for(i = 0; i < set_Contents.length; i++)
             {
-                content_list = []
+                content_list = [];
                 caution = "";
                 tag = "";
-                console.log(set_Contents[i])
                 if (set_Contents[i][5] != "")
                 {
                     if (tag.length == 0)
                     {
-                        tag += "<br>"
                     }
                     if(set_Contents[i][5].indexOf(", ") != -1)
                     {
@@ -116,7 +136,7 @@
                 }
                 if (set_Contents[i][6] != "ja-JP")
                 {
-                    caution += "<br><span style=\"color:orange\">日本語ではない言語での記事です！</span>";
+                    caution += "<br><span style=\"color:orange\">※日本語ではない言語での記事です！</span>";
                 }
                 if (set_Contents[i][4])
                 {
@@ -124,18 +144,26 @@
                 }
                 time_Local = Conv_UTC(set_Contents[i][1])
                 target_id = 'latest' + (i + 1)
-                document.getElementById(target_id).innerHTML = "<a href=\"/HP/Blog/read.html?id=" + set_Contents[i][0] +"\">" + set_Contents[i][2] + "</a><br>(" + time_Local + ")" + tag + caution + "<br><br>"
+                document.getElementById("latest").innerHTML += "<div class=\"article_card\" id=\"latest"+ (i+1) +"\"><br><a href=\"/HP/Blog/read.html?id=" + set_Contents[i][0] +"\">" + set_Contents[i][2] + "</a><br>" + time_Local  + "<br>" + caution /*+ tag */  +  "</div>";
             }
-            return 
+            if(set_Contents.length < 10)
+            {
+                document.getElementById("latest").innerHTML += "<br><div>これ以上は遡れないよ</div>"
+            }
+            return
         }
         
         async function main()
         {
             var html_replace = []
-            var response = await Client.from("Titles").select('*, Articles(title )').eq('Flag_Hidden', false).order('created_at', { ascending: false }).limit(10)
+            var response = await Client.from("Titles").select('*, Articles(title)').eq('Flag_Hidden', false).order('created_at', { ascending: false }).limit(10)
             var env_res = await fetch("/HP/resource/resource.json", {cache:"no-cache"})
             response = await response["data"]
-            console.info(await response)
+            if(await response == null)
+            {
+                document.getElementById("latest").innerHTML = "データが取得できませんでした"
+                return;
+            }
             const env = await env_res.json()
             for (i = 0; i < await response.length;i++)
             {
