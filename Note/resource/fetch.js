@@ -1,9 +1,15 @@
 fetch("/HP/resource/header.html")
         .then((response) => response.text())
-        .then((data) => document.querySelector("#menu").innerHTML = data);
+        .then((data) =>document.getElementById("menu").innerHTML = data)
 fetch("/HP/resource/footer.html")
         .then((response) => response.text())
-        .then((data) => document.querySelector("#footer").innerHTML = data);
-fetch("/HP/Note/resource/header_sub.html")
-        .then((response) => response.text())
-        .then((data) => document.querySelector("#menu_sub").innerHTML += data);
+        .then((data) => document.getElementById("footer").innerHTML = data);
+console.info("H/F Load done")
+
+document.title += "｜ノブ"
+console.info("Title rewrited")
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+console.info("Analysis done")
