@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="ja-JP">
+    <head>
+        <title>ページの仕様とか</title>
+        <link rel="stylesheet" href="/HP/resource/common.css">
+        <link rel="icon" href="resource/favicon.png">
+        <style>
+            #Note
+            {
+                background-color: aqua;
+            }
+
+            #note_CR
+            {
+                background-color: aquamarine;
+                border-right: 0px;
+            }
+            .char
+            {
+                width: 300px;
+                text-align: center;
+                border: 2px solid aliceblue;
+                border-collapse: collapse;
+                background-color: silver;
+                color: black;
+
+            } 
+
+            td
+            {
+                border: 1px solid aliceblue;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="header" translate="no">
+            <div id="menu" class="menu"></div>
+            <div id="menu_sub" class="menu_sub"></div>
+        </div>
+        <div id="main_content">
+            <h1>ページの仕様に関すること</h1>
+            <div style="padding-top: 10px; padding-left: 10px;">
+                <br>
+                超長いです、戻るなら今のうち！<br>
+                <br>
+                コードは基本全部手打ちです<br>
+                今の時代AIがやってくれる、という人もいるでしょうが苦しみたいので手打ちしてます<br>
+                マネしたいページがあったらソースコード全部引っ張って実験して作ってます<br>
+                時間こそかかりますが、作ってるときはすごく楽しいのですよ<br>
+                <br>
+                <h2>全ページ共通部分に関すること(html・JavaScript編)</h2><br>
+                <p>
+                    <h3>ヘッダー部</h3>
+                    htmlのheadタグです<br>
+                    全ページ共通のCSS、bodyのヘッダー・フッターの処理を行うJSファイルがあったり(これ後述)<br>
+                    アイコンは適当に検索で出てきた地球のアイコンです、著作権は許してください((<br>
+                    後はこまごまとスタイルの処理が入ってるくらいです<br>
+                </p>
+                <br>
+                <p>
+                    <h3>ボディー部</h3>
+                    htmlのbodyタグです<br>
+                    ここにはページを作り始めた22年半ばから今までのいろいろが詰まってます<br>
+                    主に、ヘッダーとフッターですが<br>
+                    上のメニューバーとページの一番下にあるCopyrights～のやつです<br>
+                    最初のうちはページが少ないから全部手打ちで更新すればいいかと思っていました<br>
+                    しかし、私は怠惰ですからページの更新をそのうち面倒に思い始めたのです<br>
+                    そういうわけでJavaScriptを使って読み出すようにしたわけですが、めちゃ時間かかりました<br>
+                    よくわからんところでつまづいた記憶があります<br>
+                    あとはJavaScriptを無効化しててもある程度は移動できるようにできています<br>
+                    PCで見てる人がいたらぜひF5連打してみてください<br>
+                    一瞬だけですが簡易メニューが見えるかもれません<br>
+                </p>
+                <br>
+                <h2>全ページ共通部分に関すること(CSS編)</h2>
+                <p>
+                    色とか大きさとか配置とかのスタイルです<br>
+                    デザインはWindows 95のものが気に入っていたのでそれに寄せる形にしました<br>
+                    昔はページごとに全部styleタグの中に必要な要素ぶち込んで単体で表示できるようにしてました<br>
+                    が、前述のヘッダー・フッターの処理同様、置き換えが非常に面倒だったので別ファイル化しました<br>
+                    スマホ対応もしてるページがあったりしますが、処理し忘れたものがいくつかありますのでそのうち何とかします()<br>
+                </p>
+                <br>
+                <h2>やりたいことの自由記述欄</h2>
+                ダークモード対応<br>
+                あの昼の海みたいな色でも夜に暗い部屋で作業してると目に来るのでもっと暗い色も入れたい<br>
+                時計機能追加<br>
+                時間によって背景色が変わったら面白そうだなっと思ったので気が向いたらやります<br>
+                Cookie使用<br>
+                ユーザー指定のダークモード対応するためにデータを保存しなければなりませんから、Cookieです<br>
+                Cookieポリシーなるものを付けなければならないようですが、これが面倒くさい<br>
+                ブラウザの情報、もっと言えば皆様方の情報は取ることはまずないのにつける必要があるらしいです<br>
+            </div>
+        </div>
+        <noscript>
+            <center>
+                <style>
+                    a#cdn_js
+                    {
+                        background-color: aquamarine;
+                        color: orangered;
+                        border: solid 1px grey;
+                        border-top: 0px;
+                    }
+
+                    a:hover#cdn_js
+                    {
+                        background-color: cornflowerblue;
+                        color: orange;
+                    }
+                </style>
+                以下は現代のJavaScriptが使えない人向けです<br>
+                勝手に使ってください<br>
+                <br>
+                <div>
+                    トップディレクトリ(pentees.github.io/HP/)配下のものたち<br>
+                    <a href="/HP/index.html" class="menu" id="home">サイトトップ</a>
+                    <a href="/HP/build.html" class="menu" id="build">変なところ</a>
+                    <a href="/HP/link.html" class="menu" id="link">SNSへのリンク</a>
+                    <a href="/HP/menu.html" class="menu" id="menu">よくわかんない他のやつら</a>
+                </div>
+                <br>
+                <div>
+                    このディレクトリ(pentees.github.io/HP/Note/)配下のものたち<br>
+                    <a href="./index.html" class="menu" id="home_note">トップ</a>
+                    <a href="./char_special.html" class="menu" id="char">記号と文字コード</a>
+                    <a href="./css_table.html" class="menu" id="css_PC">CSS(PC用)</a>
+                    <a href="./js_cdn_resolve.html" class="menu" id="cdn_js">CDNとJavascript</a>
+                </div>
+                <div style="padding-top: 50px;">Copyrights 2027 pptx2015, All rights reserved.</div>
+            </center>
+        </noscript>
+        <div id="footer"></div>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+        <script src="/HP/resource/fetch.js"></script>
+    </body>
+</html>

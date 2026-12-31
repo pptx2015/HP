@@ -3,35 +3,44 @@
 <html lang="ja-JP">
     <head>
         <title>特殊記号文字</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/HP/resource/common.css">
+        <link rel="stylesheet" href="/HP/resource/common_sp.css">
         <link rel="icon" href="/HP/resource/favicon.png">
-        <link rel="stylesheet" href="resource/menu_sub.css">
-        <script src="resource/fetch.js"></script>
+        <link rel="stylesheet" href="/HP/resource/menu_sub.css">
         <style>
-            a#Note
+            #Note
             {
                 background-color: aqua;
-                border: solid 1px grey;
-                border-top: 0px;
+                border: 0px;
             }
 
-            a#char
+            #char
             {
                 background-color: aquamarine;
-                border: solid 1px grey;
-                border-top: 0px;
+                border: 0px;
             }
 
             .char
             {
-                width: 300px;
+                max-width: 300px;
+                min-width: 150px;
                 text-align: center;
                 border: 2px solid aliceblue;
                 border-collapse: collapse;
                 background-color: silver;
                 color: black;
 
+                
             } 
+
+            @media screen and (max-width:500px)
+            {
+                rt
+                {
+                    display: none;
+                }
+            }
 
             td
             {
@@ -40,8 +49,10 @@
         </style>
     </head>
     <body>
-        <div id="menu" style="display: inline;"></div>
-        <div id="menu_sub" style="display: inline;"></div>
+        <div id="header" translate="no">
+            <div id="menu" class="menu"></div>
+            <div id="menu_sub" class="menu_sub"></div>
+        </div>
         <div id="main_content">
             <h1>特殊記号文字</h1>
             <div style="padding-top: 10px; padding-left: 10px;">
@@ -73,11 +84,13 @@
                     <tr><td>┻</td><td>0x2835</td><td>U+253B</td></tr>
                     <tr><td>╋</td><td>0x2836</td><td>U+254B</td></tr>
                 </table>
+                <br>
+                &amp;amp;→&amp;
             </div>
         </div>
         <br>
-        <noscript>
-            <center>
+        <div id="footer">
+            <noscript>
                 <style>
                     a#char
                     {
@@ -111,9 +124,11 @@
                     <a href="./css_table.html" class="menu" id="css_PC">CSS(PC用)</a>
                     <a href="./js_cdn_resolve.html" class="menu" id="cdn_js">CDNとJavascript</a>
                 </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
-            </center>
-        </noscript>
-        <div id="footer" style="display: inline;"></div>
+                <div style="padding-top: 50px;">Copyrights 2027 pptx2015, All rights reserved.</div>
+            </noscript>
+            <div class="Copyrights"></div>
+        </div>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+        <script src="/HP/resource/fetch.js"></script>
     </body>
 </html>

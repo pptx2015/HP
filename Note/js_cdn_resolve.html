@@ -3,22 +3,23 @@
 <html lang="ja-JP">
     <head>
         <title>CDNとJavascript</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/HP/resource/common.css">
+        <link rel="stylesheet" href="/HP/resource/common_sp.css">
         <link rel="icon" href="/HP/resource/favicon.png">
-        <link rel="stylesheet" href="resource/menu_sub.css">
+        
+        <link rel="stylesheet" href="/HP/resource/menu_sub.css">
         <style>
-            a#Note
+            #Note
             {
                 background-color: aqua;
-                border: solid 1px grey;
-                border-top: 0px;
+                border-right: 0px;
             }
 
-            a#cdn_js
+            #cdn_js
             {
                 background-color: aquamarine;
-                border: solid 1px grey;
-                border-top: 0px;
+                border-right: 0px;
             }
 
             td
@@ -27,9 +28,11 @@
             }
         </style>
     </head>
-    <body style="white-space: nowrap;">
-        <div id="menu" style="display: inline;"></div>
-        <div id="menu_sub" style="display: inline;"></div>
+    <body>
+        <div id="header" translate="no">
+            <div id="menu" class="menu"></div>
+            <div id="menu_sub" class="menu_sub"></div>
+        </div>
         <div id="main_content">
             <h1>CDNとJavascript</h1>
             <div style="padding-top: 10px; padding-left: 10px; overflow-wrap: break-word;">
@@ -40,9 +43,9 @@
                 <s>そもそもこんな辺境に来てくれる人はいるのか怪しいですが...</s>私の失態を見てくださると幸いです<br>
                 <br>
                 データベースを扱ってみたいなで作ったのがBlog機能です<br>
-                データベースには<a href="https://supabase.com">Supabase</a>を使い、他はすべてここで処理できるようにと考えていました。<br>
+                データベースには<a target="_blank" href="https://supabase.com">Supabase</a>を使い、他はすべてここで処理できるようにと考えていました。<br>
                 とりあえずデータの読み出しさえできればここで表示する分には申し分ないので<br>
-                そこだけ作ろうと思って<a href="https://supabase.com/docs/reference/javascript/">公式ドキュメント</a>から<s>パクって</s>持ってきて作ったのが以下のコード<br>
+                そこだけ作ろうと思って<a target="_blank" href="https://supabase.com/docs/reference/javascript/">公式ドキュメント</a>から<s>パクって</s>持ってきて作ったのが以下のコード<br>
 <pre>
     &lt;html&gt;
         ...
@@ -54,10 +57,10 @@
         ...
     &lt;/html&gt;
 </pre>
-                しかし、import ...の行で外部からインポートできません的なエラーが吐かれます<br>
-                Google君に聞いてみたところmoduleを付けると大丈夫と言われたのでそう書き変えました。<br>
-                しかし、CDNのものにmoduleタグをつけてもダメです<br>
-                んで、Pythonを使ったAPI Serverを建ててそこを介する処理にしようとしましたが、面倒くさくってやめました。(この間2週間)<br>
+                しかし、5行目、import ...の行で外部からインポートできません的なエラーが吐かれます<br>
+                Google君に聞いてみたところ3行目のscriptタグmoduleを付けると大丈夫と言われたのでそう書き変えました。<br>
+                しかし、これは意味を成しませんでした<br>
+                んで、あまりにもエラーめんどくさくってPythonを使ったAPI Serverを建ててそこを介する処理にしようとしましたが、面倒くさくってやめました。(この間2週間)<br>
                 そして、ネットの海をさまよっていると、こんなものを発見<br>
 <pre>
 &lt;!DOCTYPE html&gt;
@@ -92,13 +95,13 @@
     &lt;/script&gt;
 &lt;/html&gt;
 
-<a href="https://github.com/supabase/supabase/issues/21261#issuecomment-1946066213">https://github.com/supabase/supabase/issues/21261#issuecomment-1946066213</a>より
+<a class="in_pre" target="_blank" href="https://github.com/supabase/supabase/issues/21261#issuecomment-1946066213">https://github.com/supabase/supabase/issues/21261#issuecomment-1946066213</a>より
 
 </pre>
-                つまりimportはいらない子だったということです。ありがとう海外ニキ。<br>
-                CDNインストール(scriptタグを使う、Web向け)を行うのならばimportを使わないように！<br>
-                公式ドキュメントから何も考えずにコピペしてくると必ずブチ当たる間違いだと思います、気を付けてください！<br>
-                ここさえ乗り越えたらあとは公式ドキュメントを使って何でもできます、つまり無敵です
+                重要なのは8行目、2つ目のscriptタグの最初です<br>
+                なんと、importなんて最初からいらなかったのです<br>
+                コピペなんてあんまりするもんじゃないですね...<br>
+                
             </div>
         </div>
         <noscript>
@@ -136,10 +139,11 @@
                     <a href="./css_table.html" class="menu" id="css_PC">CSS(PC用)</a>
                     <a href="./js_cdn_resolve.html" class="menu" id="cdn_js">CDNとJavascript</a>
                 </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
+                <div style="padding-top: 50px;">Copyrights 2027 pptx2015, All rights reserved.</div>
             </center>
         </noscript>
-        <div id="footer" style="display: inline;"></div>
+        <div id="footer"></div>
     </body>
-    <script src="resource/fetch.js"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+    <script src="/HP/resource/fetch.js"></script>
 </html>
