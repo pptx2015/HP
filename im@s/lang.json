@@ -15,9 +15,9 @@
         "title_prefics" : "",
         "title_sufics" : "の超簡単な紹介ページ",
         "name": "ノブP",
-        "about_title_prefics" : "「",
-        "about_title_sufics" : "ってどんな  ヤツ？」の表示を見るやつ",
-        "describe" : "25.09～の新人Pです<br>765プロ中心に他ブランドを程よく追ってます<br>ごくたまにツアマスしてます<br>4/3前後はRT(RP)多めになると思います<br>フォローとかいいねとかの反応くれると飛んで喜びます<br>",
+        "about_title_prefics" : "",
+        "about_title_sufics" : "ってどんなヤツ？",
+        "describe" : "25.09～の新人Pです<br>765プロ中心に他ブランドを程よく追ってます<br>ごくたまにツアマスしてます<br>4/3前後はRT(RP)多めになると思います<br>フォローとかいいねとかの反応くれると喜びます<br>",
         "idols":
         {
             "head": "担当たち",
