@@ -8,7 +8,7 @@
         <link rel="icon" href="/HP/resource/favicon.png">
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-WGLFVT8EKD"></script>
     </head>
-    <body>
+    <body lang="ja-JP">
         <div id="menu_bar">
             <h3 id="title"></h3>
             <select name="language" id="lang" onchange="lang_change()"></select><br>
@@ -205,6 +205,7 @@
                 document.getElementById("describe_"+ lang["SNS"][i]).innerHTML = await lang[user_lang]["SNS_describe"][lang["SNS"][i]]
                 document.getElementById("Name_"+lang["SNS"][i]).innerHTML = await lang[user_lang]["SNS_Name"][await lang["SNS"][i]]
             }
+            document.body.lang = user_lang
             document.title = await lang[user_lang]["title_prefics"] + await lang[user_lang]["name"] + await lang[user_lang]["title_sufics"]
             document.getElementById("title").innerHTML = document.title
             document.title = await lang[user_lang]["name"]
