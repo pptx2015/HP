@@ -33,9 +33,10 @@ body
 
 #about_me, #about_me_title
 {
-    width: 100%;
+    width: 95%;
     text-align: center;
     padding-top: 10px;
+    margin: 0 auto;
     white-space: pre-line;
 }
 
