@@ -1,0 +1,88 @@
+@media screen and (max-width:600px)
+{
+    *
+    {
+        top: 0;
+        left: 0;
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+    }
+    h1
+    {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        text-align: center;
+    }
+
+    .innerlink
+    {
+        text-align: center; padding-top: 20px;
+    }
+    .menu ul
+    {
+        height: 40px;
+    }
+
+    .menu
+    {
+        font-size: 18px;
+    }
+
+
+    .menu a
+    {
+        padding: 8px 7px;
+    }
+
+    #main_content
+    {
+        padding: 0;
+    }
+
+    h1#title
+    {
+        text-align: center;
+        font-size: 36px;
+        margin: 10px 0;
+    }
+
+    .paragraph_main
+    {
+        padding: 0 auto;
+        padding-top: 10px;
+    }
+    
+    h3
+    {
+        font-size: 21px;
+        padding: 0;
+        padding-top: 10px;
+    }
+    
+    
+    .Copyrights
+    {
+        padding: 25px 0;
+        font-size: 6px;
+    }
+
+    .article_card
+    {
+        width: 100%;
+        display: block;
+        text-align: left;
+        padding: 0px auto;
+    }
+
+    pre
+    {
+        width: 90%;
+        text-align: left;
+    }
+
+    #latest
+    {
+        padding-left: 20px;
+    }
+}
