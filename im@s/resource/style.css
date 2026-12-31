@@ -1,262 +1,338 @@
-    *
-    {
-        font-family: "Noto Sans JP", sans-serif;
-        padding: 0;
-        margin: 0;
-        border: 0;
-    }
+*
+{
+    font-family: "Noto Sans JP", sans-serif;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
 
-    #title
-    {   
-        padding: 1% 2% 0;
-        font-style: italic;
-        padding-left: 2%;
-    }
+body
+{
+    background: midnightblue;
+    color: aliceblue;
+}
 
-    #about_me, #about_me_title
-    {
-        text-align: center;
-        padding-top: 10px;
-    }
+#menu_bar
+{
+    z-index: 10;
+    display: block;
+    position: sticky;
+    padding: 0 12%;
+    padding-top: 10px;
+    top: 0;
+    height: 100%;
+    color: black;
+    background-color: aliceblue;
+    border-bottom: 1px solid;
 
-    .MB
+    white-space: nowrap;
+    overflow-x: hidden;
+}
+
+#title
+{
+    font-style: italic;
+}
+
+#about_me, #about_me_title
+{
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+.MB
+{
+    display: none;
+}
+
+.PC
+{
+    display: flex;
+}
+
+.AS
+{
+    border-color: rgba(243, 79, 109);
+}
+
+.CG
+{
+    border-color: rgba(38, 129, 200);
+}
+
+.ML
+{
+    border-color: rgba(255, 195, 11);
+}
+
+.SC
+{
+    border-color: rgba(141, 187, 255);
+}
+
+.GK
+{
+    border-color: rgba(243, 152, 0);   
+}
+
+select
+{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    vertical-align: middle;
+    text-align:center;
+    border: 1px solid;
+    border-radius: 8px;
+}
+
+.Game_ID
+{
+    align-items: center;
+    text-align: center;
+}
+
+.SNS-card, .hover-card
+{
+    user-select: none;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    width: 80%;
+    max-width: 500px;
+    min-width: 200px;
+    padding: 10px;
+    margin: 30px auto;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow-x: hidden;
+    text-align: left;
+}
+
+.idol-name
+{
+    
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    font-size: 25px;
+    color: aliceblue;
+    
+    font-weight: 450;
+}
+.idol-card
+{
+    height: 100%;
+    border: 4px solid;
+    margin: 2.5% 0;
+    
+    align-items: center;
+    text-align: center;
+    
+    width: 100%;
+    max-width: 250px;
+    min-width: 300px;
+    border-radius: 12px;
+    
+    padding: 5px 0;
+
+    background-color: rgba(95, 94, 94, 0.6);
+
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1 1 0px;
+}
+
+.SNS-card
+{
+    background-color: rgba(0, 192, 192, 0.7);
+    display: flex;
+    height: 100%;
+    color: darkblue;
+}
+
+img.SNS-card
+{
+    width: 30px;
+    height: 30px;
+    align-items: flex-start;
+    flex:1 1 0%
+}
+
+.card_main
+{
+    padding-left: 10px;
+    flex-shrink:0;
+}
+img.img_SNS-card
+{
+    border: 10px solid rgba(255, 255, 0, 0);
+    width: 30px;
+    height: 30px;
+    object-fit:cover;
+    vertical-align: middle;
+}
+
+.hover-card:hover 
+{
+    z-index: 2;
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+h3.hover-card 
+{
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.index, .index_about
+{
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.80);
+    text-align: center;
+    
+    white-space: nowrap;
+    overflow-x: hidden;
+}
+.index_about
+{
+    border-top: 0;
+}
+
+a
+{
+    text-decoration: none;
+    color: ghostwhite;
+}
+a:visited
+{
+    color: aliceblue;
+}
+
+#JST
+{
+    padding: 2px 0;
+    text-align: right;
+}
+
+#footer
+{
+    text-align: center;
+    padding: 10px 0;
+}
+
+#idols
+{
+    max-width: 1000px;
+    min-height: 200px;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    gap: 8% 5%;
+    flex-flow: wrap row;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    padding-top: 2.5%;
+}
+
+#about_me_title
+{
+    font-size: 18px;
+}
+
+#CGSS
+{
+    color: rgb(38,129,200);
+    background:  rgba(38,129,200, 0.5);
+    border-color:  rgba(38,129,200, 0.8);
+}
+
+#MLTD
+{
+    color: rgb(255,192,11);
+    background:  rgba(255,192,11, 0.5);
+    border-color:  rgba(255,192,11, 0.8);
+}
+
+#SCSP
+{
+    color: rgb(141, 187, 255);
+    background:  rgba(141, 187, 255, 0.5);
+    border-color:  rgba(141, 187, 255, 0.8);
+}
+
+#GK
+{
+    color: rgb(243, 152, 0);
+    background:  rgba(243, 152, 0, 0.5);
+    border-color:  rgba(243, 152, 0, 0.8);
+}
+
+
+#CGSS_id, #MLTD_id, #SCSP_id, #GK_id
+{
+    color: aliceblue;
+}
+
+#Copy_CGSS, #Copy_MLTD, #Copy_SCSP, #Copy_GK
+{
+    color: cornsilk;
+}
+
+@media screen and (max-width: 480px)
+{
+    .PC
     {
         display: none;
     }
-    
-    .PC
+    .MB
     {
         display: flex;
     }
-
-    .AS
-    {
-        border-color: rgba(243, 79, 109);
-    }
-
-    .CG
-    {
-        border-color: rgba(38, 129, 200);   
-    }
-
-    .ML
-    {
-        border-color: rgba(255, 195, 11);   
-    }
-
-    .SC
-    {
-        border-color: rgba(141, 187, 255);
-    }
-
-    .GK
-    {
-        border-color: rgba(243, 152, 0);   
-    }
-
-    select
-    {
-        margin-top: 10px;
-        margin-bottom: 10px;
-        margin-left: 5%;
-        vertical-align: middle;
-        text-align:center;
-        border: 1px solid;
-        border-radius: 12px;
-    }
-
-    .Game_ID
-    {
-        align-items: center;
-        text-align: center;
-    }
-
     .SNS-card, .hover-card
     {
-        border: 1px solid rgba(0, 0, 0, 0.3);
         width: 80%;
-        max-width: 500px;
-        min-width: 200px;
-        padding: 10px;
-        margin: 30px auto;
-        border-radius: 12px;
-        background-color: rgba(0, 0, 1, 0.1);
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        overflow-x: hidden;
-        text-align: left;
-    }
-    .idol-card
-    {
-        text-align: center;
-        
-        
-        height: 100%;
-        border: 4px solid;
-        margin: 2.5% 0;
-        
-        align-items: center;
-        text-align: center;
-        
-        width: 100%;
-        max-width: 250px;
-        min-width: 300px;
-        border-radius: 12px;
-        
-        padding: 5px 0;
-
-        border-radius: 5px;
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        flex: 1 1 0px;
-    }
-    img.SNS-card
-    {
-        width: 30px;
-        height: 30px;
-        align-items: flex-start;
-        flex:1 1 0%
+        user-select: none;
+        transition: none;
     }
 
-    .SNS-card
-    {
-        display: flex;
-        background-color: rgba(0, 127, 127, 0.05);
-        height: 50px;
-    }
     #menu_bar
     {
-        position: sticky;
-        top: 0;
-        padding-inline: 15px;
-        height: 100%;
-        background-color: aliceblue;
-        border-bottom: 1px solid;
-    }
-    .card_main
-    {
-        padding-left: 10px;
-        flex-shrink:0;
-    }
-    .img_SNS-card
-    {
-        border: 10px solid rgba(255, 255, 0, 0);
-        width: 30px;
-        height: 30px;
-        object-fit:cover;
-        vertical-align: middle;
+        
+        padding: 0 20px;
+        padding-top: 10px;
     }
 
     .hover-card:hover 
     {
-      transform: translateY(-8px);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        transform: none;
+        box-shadow: 0;
     }
-
-    h3.hover-card 
+    h3.index
     {
-      margin: 0 0 5px 0;
-      font-weight: 600;
-      font-size: 18px;
-    }
-
-    h3.idol_name
-    {
-        font-weight: 450;
         font-size: 24px;
     }
-
-    h3.index, h3.index_about
+    h3.index_about
     {
-        padding: 20px 0;
-        border-top: 1px solid rgba(0, 0, 0, 0.80);
-        text-align: center;
+        font-size: 18px;
     }
-
-    a
+    h3.hover-card
     {
-        text-decoration: none;
-    }
+        margin: 0 0 5px 0;
+        font-weight: 600;
+        font-size: 12px;
+        overflow-x: hidden;
+        white-space: nowrap;
 
-    #JST
-    {
-        text-align: right;
     }
-
-    @media screen and (max-width: 480px)
+    .idol-card
     {
-        .PC
-        {
-            display: none;
-        }
-        .MB
-        {
-            display: flex;
-        }
-        .SNS-card, .hover-card
-        {
-            
-            width: 80%;
-            user-select: none;
-            transition: none;
-        }
-        .hover-card:hover 
-        {
-            transform: none;
-            box-shadow: 0;
-        }
-        body
-        {
-            padding-left: 10px;
-            padding-right: 10px;
-            font-size: 15px;
-        }
-        h3.index
-        {
-            font-size: 24px;
-        }
-        h3.index_about
-        {
-            font-size: 18px;
-        }
-        h3.hover-card
-        {
-            margin: 0 0 5px 0;
-            font-weight: 600;
-            font-size: 12px;
-            overflow-x: hidden;
-            white-space: nowrap;
-
-        }
-        select
-        {
-            padding-left: 0%;
-        }
-        .idol-card
-        {
-            font-size: 15px;
-        }
+        font-size: 15px;
     }
-
-    h3.idol_name
-    {
-        border: 0px;
-        margin: 0px;
-        padding: 0px;
-        font-size: 24px;
-    }
-    
-    #idols
-    {
-        max-width: 1000px;
-        min-height: 200px;
-        width: 100%;
-        height: 100%;
-        
-        display: flex;
-        gap: 8% 5%;
-        flex-flow: wrap row;
-        justify-content: center;
-        align-items: center;
-        margin: 0 auto 20px;
-        padding-top: 2.5%;
-    }
+}

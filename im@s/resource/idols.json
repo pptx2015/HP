@@ -1,49 +1,75 @@
 {
+    "//":"こんなところまで調べるだなんてすごい人ですねぇ",
+    "//":"物好きなものもいるもんですねぇ",
+    "//":"「みちこ」はこの先でも被らなそうたったんでみちこになりました()",
+    "//":"あとL,R問題が地味にめんどいのでみちこです",
+    
     "Haruka":
     {
-        "production_group":"AS",
+        "link":"10002",
+        "Group":"AS",
         "color":"#e22b30;",
         "img":""
     },
     "Miki":
     {
-        "production_group":"AS",
+        "link":"10011",
+        "Group":"AS",
         "color":"#b4e04b;",
         "img":""
     },
     "Rin":
     {
-        "production_group":"CG",
-        "color" : "#009cde",
+        "link":"20083",
+        "Group":"CG",
+        "color" : "#009cde;",
         "img":""
     },
     "Anzu":
     {
-        "production_group":"CG",
-        "color" : "#f8a3bc",
+        "link":"20140",
+        "Group":"CG",
+        "color" : "#f8a3bc;",
+        "img":""
+    },
+    "Shizuka":
+    {
+        "link":"30034",
+        "Group":"ML",
+        "img":""
+    },
+    "Michiko":
+    {
+        "link":"30039",
+        "Group":"ML",
+        "color" : "#6495cf;",
         "img":""
     },
     "Mano":
     {
-        "production_group":"SC",
+        "link":"50011",
+        "Group":"SC",
         "color":"#ffbad6;",
         "img":""
     },
     "Hiori":
     {
-        "production_group":"SC",
+        "link":"50007",
+        "Group":"SC",
         "color":"#144384;",
         "img":""
     },
     "Meguru":
     {
-        "production_group":"SC",
+        "link":"50017",
+        "Group":"SC",
         "color":"#ffe012;",
         "img":""
     },
     "Kotone":
     {
-        "production_group":"GK",
+        "link":"60003",
+        "Group":"GK",
         "color":"#f8c112;",
         "img":""
     }
