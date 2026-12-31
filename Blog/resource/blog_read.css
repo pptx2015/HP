@@ -1,0 +1,274 @@
+
+#main_content
+{
+    padding-left: 10px;
+}
+
+#window
+{
+    display: none;
+    padding-top: 30px;
+    width: calc(100% - 10px);
+    margin: 0 auto;
+}
+.window_frame
+{
+    text-align: initial;
+    max-width: 800px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid;
+    border-top-color: azure;
+    border-left-color: beige;
+    border-bottom-color: gray;
+    border-right-color: darkslategrey;
+
+    padding: 4px;
+    background-color: aliceblue;
+    color: black;
+    margin: 0 auto;
+}
+
+.title_bar
+{
+    background: blue;
+    height: 20px;
+    padding-left: 5px;
+    margin: auto 0;
+    border: 2px solid blue;
+    display: flex;
+    flex: content;
+    > #blog_title
+    {
+        padding-left: 5px;
+        color: white;
+    }
+}
+
+.blog_main
+{
+    max-height: 550px;
+    border: 2px solid white;
+    border-top-color: darkslategrey;
+    border-left-color: gray;
+    border-bottom-color: gainsboro;
+    border-right-color: gainsboro;
+    
+    padding: 8px 10px;
+    
+    overflow-y: auto;
+}
+
+#result
+{
+    max-height: 30vh;
+    overflow-y: auto;
+}
+
+#sidebar
+{
+    vertical-align: middle;
+    margin: auto 0;
+    display: inline-block;
+}
+
+#date
+{
+    height: 25px;
+    padding-left: 5px;
+    margin: auto 0;
+    display: flex;
+}
+
+
+#created_at, #updated_at
+{
+    border: 2px solid white;
+    border-top-color: darkgrey;
+    border-left-color: gray;
+    border-bottom-color: gainsboro;
+    border-right-color: gainsboro;
+    padding: 0 5px;
+    gap: 2px;
+}
+
+#returntotop
+{
+    visibility: hidden;
+    height: 0px;
+}
+
+#returntotop a
+{
+    color: blue;
+}
+#result_link a
+{
+    all: initial;
+    color: blue;
+}
+
+
+@media screen and (max-width: 830px)
+{
+    
+    #window
+    {
+        padding-left: 0;
+        margin: 0;
+    }
+    .window_frame
+    {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        border: 1px solid;
+        border-top-color: darkslategrey;
+        border-left-color: gray;
+        border-bottom-color: gainsboro;
+        border-right-color: gainsboro;
+
+        display: block;
+    }
+}
+@media screen and (max-width: 500px)
+{
+    #main_content
+    {
+        padding: 0;
+        width: 100%;
+    }
+    *
+    {
+        font-size: 18px;
+    }
+
+    h1
+    {
+        font-size: 30px;
+    }
+    h3
+    {
+        font-size: 24px;
+    }
+    #window
+    {
+        display: none;
+        padding-top: 10px;
+        width: 100%;
+        margin: 0;
+    }
+    .window_frame
+    {
+        width: 90%;
+        margin: 0;
+        border: 1px solid;
+        border-top-color: darkslategrey;
+        border-left-color: gray;
+        border-bottom-color: gainsboro;
+        border-right-color: gainsboro;
+
+        display: block;
+        margin: 0 auto;
+    }
+
+    .title_bar
+    {
+        width: 98%;
+        background: blue;
+        height: 20px;
+        padding-left: 1px;
+        margin: auto 0;
+        border: 2px solid blue;
+        display: flex;
+        flex: content;
+    }
+    
+    img
+    {
+        width: 20px;
+        height: 20px;
+    }
+    
+    #blog_title
+    {
+        margin: auto 0;
+        font-size: 16px;
+        padding-left: 5px;
+        color: white;
+    }
+
+    .blog_main
+    {
+        max-width: 100%;
+
+        margin: 5px auto 0 auto;
+        
+        border: 2px solid white;
+        border-top-color: darkslategrey;
+        border-left-color: gray;
+        border-bottom-color: gainsboro;
+        border-right-color: gainsboro;
+        
+        padding: 0px 10px;
+        
+        overflow-y: scroll;
+    }
+
+    #result
+    {
+        border: 1px solid black;
+        padding: 10px;
+        max-height: 300px;
+        overflow-y: auto;
+    }
+
+    #sidebar
+    {
+        background-color: aliceblue;
+        color: black;   
+        width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+
+    #returntotop
+    {
+        visibility: visible;
+        display: block;
+        text-align: center;
+        height: 100%;
+    }
+
+    #date
+    {
+        margin: 10px auto;
+        width: 90%;
+        height: 100%;
+        text-align: center;
+        padding-left: 5px;
+        border: 2px solid unset;
+        display: block;
+    }
+
+    #created_at, #updated_at
+    {
+        border: 2px solid white;
+        border-top-color: darkgrey;
+        border-left-color: gray;
+        border-bottom-color: gainsboro;
+        border-right-color: gainsboro;
+        padding: 0 5px;
+        gap: 2px;
+    }
+    #latest
+    {
+        padding: 0;
+    }
+
+    #footer
+    {
+        padding: 0;
+        padding-top: 1vh;
+    }
+}

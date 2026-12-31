@@ -1,0 +1,9 @@
+#content
+{
+    overflow-y: auto;
+    font-size: 15px;
+    padding-left: 10px;
+    width: 100%;
+	box-sizing: border-box;
+    field-sizing: content;
+}
