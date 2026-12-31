@@ -5,28 +5,29 @@
         <title>a</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="/HP/im@s/resource/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="icon" href="/HP/resource/favicon.png">
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WGLFVT8EKD"></script>
     </head>
     <body>
         <div id="menu_bar">
             <h3 id="title"></h3>
             <select name="language" id="lang" onchange="lang_change()"></select><br>
+            <div id="JST"></div>
         </div>
         <div>
-            <h3 id="about_me_title" class="index_about"></h3>
-            <div id="about_me"></div>
+            <h3 id="about_me_title" class="index"></h3>
+            <div id="about_me" class="index_about"></div>
         </div>
-        
         <div id="IDOLs">
             <h3 id="idols_title" class="index">担当たち</h3>
+            <div id="idols_about" class="index_about"></div>
             <div id="idols"></div>
         </div>
         
         <div id="Game_ID">
-            <h3 class="index" id="game_ids_index">Game IDs</h3>
-            <div class="hover-card" id="CGSS" style="color: rgb(38,129,200); background: linear-gradient(90deg,rgba(38,129,200, 0.2), rgba(38,129,200, 0.5));">
+            <h3 id="Game_id_title" class="index">げぃむのあいでぇ</h3>
+            <div id="Game_id_about" class="index_about"></div>
+            <div class="hover-card" id="CGSS">
                 <h3 id="CGSS_name">
                     デレステ
                 </h3>
@@ -37,18 +38,18 @@
                     カードをタップしてIDをコピー
                 </div>
             </div>
-            <div id="MLTD" class="hover-card" style="color: rgb(255,192,11); background: linear-gradient(90deg,rgba(228, 210, 156, 0.2), rgba(255,192,11, 0.5));">
+            <div id="MLTD" class="hover-card">
                 <h3 id="MLTD_name">
                     ミリシタ
                 </h3>
-                <div id="MLTD_id">
+                <div class="id" id="MLTD_id">
                     ID: XXXXXXXX
                 </div>
-                <div id="Copy_MLTD">
+                <div class="copy" id="Copy_MLTD">
                     カードをタップしてIDをコピー
                 </div>
             </div>
-            <div id="SCSP" class="hover-card" style="color:rgb(141, 187, 255); background: linear-gradient(90deg,rgba(228, 210, 156, 0.2), rgba(141, 187, 255, 0.5));">
+            <div id="SCSP" class="hover-card">
                 <h3 id="SCSP_name">
                     シャニソン
                 </h3>
@@ -59,7 +60,7 @@
                     カードをタップしてIDをコピー
                 </div>
             </div>
-            <div id="GK" class="hover-card" style="color: rgb(243, 152, 0); background: linear-gradient(90deg,rgba(243, 152, 0, 0.2), rgba(243, 152, 0, 0.5));">
+            <div id="GK" class="hover-card">
                 <h3 id="GK_name">
                     学マス
                 </h3>
@@ -72,43 +73,54 @@
             </div>
         </div>
         <h3 class="index">HP</h3>
+        <a id="HP" href="/HP/">
             <div class="SNS-card">
                 <div class="card_main">
-                    <h3><a id="HP" href="/HP/">HP</a></h3>
-                    <p id="describe_HP">レスポンシブ非対応、非常に簡素</p>
-                </div>
+                    <h3 id="Name_HP">HP</h3>
+                    <p id="describe_HP">色々作ってます</p>
+                </div>        
             </div>
+        </a>
         <h3 class="index">SNS</h3>
         <div id="SNS">
+            <a id="Twitter" target="_blank" href="https://x.com/pptx2015">
             <div class="SNS-card">
-                <div class="img_SNS-card">
-                    <img src="/HP/im@s/resource/twitter_logo.png" style="width: 100%; height: 100%;">
-                </div>
+                <img src="/HP/im@s/resource/twitter_logo.png" class="img_SNS-card">
                 <div class="card_main">
-                    <h3><a id="Twitter" href="https://x.com/pptx2061">Twitter</a></h3>
+                    <h3 id="Name_Twitter">Twitter</h3>
                     <p id="describe_Twitter">主に出現する場所</p>
                 </div>
-            </div>
+                
+            </div></a>
+            <a id="BlueSky" target="_blank" href="https://bsky.app/profile/pptx2015.bsky.social">
             <div class="SNS-card">
-                <div class="img_SNS-card">
-                    <img src="/HP/im@s/resource/bluesky_logo.png" style="width: 100%; height: 100%;">
-                </div>
+                <img src="/HP/im@s/resource/bluesky_logo.png" class="img_SNS-card">
                 <div class="card_main">
-                    <h3><a id="BlueSky" href="https://bsky.app/profile/pptx2061.bsky.social">BlueSky</a></h3>
-                    <p id="describe_BlueSky">Twitterに入れないときに使用</p>
+                    <h3 id="Name_BlueSky">BlueSky</h3>
+                    <p id="describe_BlueSky">
+                        たまに出現<br>
+                        Twitterが動かないときとか
+                    </p>
                 </div>
             </div>
+            </a>
         </div>
-        <div id="JST"></div>
-        <div id="footer" style="text-align: center;">
-           Copytights 2026 ノブP/pptx2061<br>
+        <div id="footer">
+           Copytights 2027 ノブP/pptx2015<br>
            手書きﾁｶﾚﾀ...
         </div>
     </body>
+    <div style="color: aliceblue;"></div>
+    <!--<script src="/HP/im@s/resource/lang.js"></script>-->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+    <script src="/HP/im@s//resource/analysis.js"></script>
     <script>
         const sleep = (time) => new Promise((resolve) => setTimeout(resolve, time));
-
-        console.info(navigator)
+        
+        path_lang = "/HP/im@s/resource/lang.json",
+        path_id = "/HP/im@s/resource/id.json",
+        path_idol = "/HP/im@s/resource/idols.json",
+        path_color = "/HP/im@s/resource/color.json"
 
         function isSmartPhone()
         {
@@ -129,51 +141,140 @@
             event_touch_click = "click"
         }
 
+        async function copyid(game_name)
+        {
+            const id_json = await fetch(path_id, { cache: "no-cache" })
+            const lang_json = await fetch(path_lang, { cache: "no-cache" })
+
+            const id = await id_json.json()
+            const lang = await lang_json.json()
+            
+            game_id = await id["definitions"][game_name]["id"]
+
+            const user_lang = document.getElementById("lang").value
+            navigator.clipboard.writeText(game_id)
+            document.getElementById("Copy_"+game_name).innerHTML = await lang[user_lang]["Copy_Success"]
+            await sleep(1500)
+            if(isSmartPhone() == true)
+            {
+                document.getElementById("Copy_"+game_name).innerHTML = await lang[user_lang]["Tap_to_Copy"]
+            }
+            else
+            {
+                document.getElementById("Copy_"+game_name).innerHTML = await lang[user_lang]["Click_to_Copy"]
+            }
+        } 
+
+        async function lang_change()
+        {
+            const user_lang = document.getElementById("lang").value
+            const json_user_lang = await fetch(path_lang)
+            const json_idol = await fetch(path_idol)
+            const lang = await json_user_lang.json()
+            const idol = await json_idol.json()
+
+            document.getElementById("about_me").innerHTML = await lang[user_lang]["describe"]
+            document.getElementById("about_me_title").innerHTML = await lang[user_lang]["about_title_prefics"] + await lang[user_lang]["name"] + await lang[user_lang]["about_title_sufics"]
+            document.getElementById("idols_title").innerHTML = await lang[user_lang]["idols"]["head"]
+            document.getElementById("idols_about").innerHTML = await lang[user_lang]["idols"]["describe"]
+            
+            for(i = 0; i < lang["idols"].length; i++)
+            {
+                idol_name = await lang["idols"][i]
+                idol_group = await idol[idol_name]["Group"]
+                document.getElementById(idol_name+"_Name").innerHTML = await lang[user_lang]["idols"]["body"][idol_name]
+                document.getElementById(idol_name+"_Group").innerHTML = await lang[user_lang]["Group"][idol_group]
+            }
+            for(i = 0;i < await lang["Games"].length;i++)
+            {
+                var game_name = await lang["Games"][i]
+                document.getElementById(game_name+"_name").innerHTML = await lang[user_lang]["Game_Name"][game_name]
+                if(isSmartPhone() == true)
+                {
+                    document.getElementById("Copy_"+game_name).innerHTML = await lang[user_lang]["Tap_to_Copy"]
+                }
+                else
+                {
+                    document.getElementById("Copy_"+game_name).innerHTML = await lang[user_lang]["Click_to_Copy"]
+                }
+            }
+            document.getElementById("Game_id_title").innerHTML = await lang[user_lang]["game_id"]["index"]
+            document.getElementById("Game_id_about").innerHTML = await lang[user_lang]["game_id"]["describe"]
+            for(i = 0;i < await lang["SNS"].length;i++)
+            {
+                document.getElementById("describe_"+ lang["SNS"][i]).innerHTML = await lang[user_lang]["SNS_describe"][lang["SNS"][i]]
+                document.getElementById("Name_"+lang["SNS"][i]).innerHTML = await lang[user_lang]["SNS_Name"][await lang["SNS"][i]]
+            }
+            document.title = await lang[user_lang]["title_prefics"] + await lang[user_lang]["name"] + await lang[user_lang]["title_sufics"]
+            document.getElementById("title").innerHTML = document.title
+            document.title = await lang[user_lang]["name"]
+        }
+
         async function main()
         {
-            const res_lang = await fetch("/HP/im@s/resource/lang.json",{ cache: "no-cache" })
+            const detail_link = "https://idollist.idolmaster-official.jp/search/detail/";
+            const res_lang = await fetch(path_lang)
+            const res_idol = await fetch(path_idol)
+            const res_id = await fetch(path_id)
+            const res_color = await fetch(path_color)
+
             const resource = await res_lang.json()
-            const res_ids = await fetch("/HP/im@s/resource/game_id.json",{ cache: "no-cache" })
-            const ids = await res_ids.json()
-            const res_idol = await fetch("/HP/im@s/resource/idols.json",{ cache: "no-cache" })
+            const id = await res_id.json()
             const idol = await res_idol.json()
+            const color = await res_color.json()
             var options,idol_content=""
+
+            const user_lang = navigator.language;
+
             for(i = 0; i < resource["language"].length; i++)
             {
-                console.info(resource["language"][i], resource["name"][i])
                 options += "<option value=" + resource["language"][i] + ">" + resource["name"][i] + "</option>"
             }
 
             document.getElementById("lang").innerHTML = options
             const defaults = await resource["language"][0]
-
+            
             document.getElementById("title").innerHTML = await resource[defaults]["name"]
             document.getElementById("about_me_title").innerHTML = await resource[defaults]["about_title_prefics"] + resource[defaults]["name"] + resource[defaults]["about_title_sufics"]
-            document.getElementById("about_me").innerHTML = await resource[defaults]["describe"]
+            if(await resource[defaults]["describe"] != undefined)
+            {
+                document.getElementById("about_me").innerHTML = await resource[defaults]["describe"]
+            }
+            if(resource[defaults]["idols"]["describe"] != undefined)
+            {
+                document.getElementById("idols_about").innerHTML = await resource[defaults]["idols"]["describe"]
+            }
+            
             
             for(i = 0; i < resource["idols"].length; i++)
             {
+                idol_name = ""
+                idol_content = ""
                 idol_name = resource["idols"][i]
-                idol_content += "<div class=\"idol-card " + idol[idol_name]["production_group"] + "\" id=\"" + idol_name + "\" style=\" border-color:"+ idol[idol_name]["color"] +"\">\n";
-                idol_content += "<h3 id=\"" + idol_name + "_Name\" class=\"idol_name\">"+ resource[defaults]["idols"]["body"][idol_name] +"</h4>\n";
-                idol_content += "<p id=\"" + idol_name + "_Group\" style=\"color:"+ resource["color"][idol[idol_name]["production_group"]] +"\">"+ resource[defaults]["Group"][idol[idol_name]["production_group"]] +"</p>\n";
-                idol_content += "</div>\n";
+                if(idol[idol_name] != undefined)
+                {
+                    idol_belong = idol[idol_name]["Group"]
+                    idol_content += "<a target=\"_blank\" href=\""+ detail_link + idol[idol_name]["link"]+"\">\n<div class=\"idol-card " + idol[idol_name]["Group"] + "\" id=\"" + idol_name + "\"style=\"border-color:"+ color[idol_belong][idol_name] +"\">";
+                    idol_content += "<h3 id=\"" + idol_name + "_Name\" class=\"idol_name\">"+ resource[defaults]["idols"]["body"][idol_name] + "</h3>";
+                    idol_content += "<p id=\"" + idol_name + "_Group\" style=\"color:"+ color["Group"][idol_belong] +";\">"+ resource[defaults]["Group"][idol_belong] +"</p></div></a>";
+                }
+                document.getElementById("idols").innerHTML += idol_content
             }
             document.getElementById("idols_title").innerHTML = await resource[defaults]["idols"]["head"]
-            document.getElementById("idols").innerHTML = idol_content
+            document.getElementById("idols_about").innerHTML = await resource[defaults]["idols"]["describe"]
 
-            for(i = 0;i < await ids["elements"].length;i++)
+            for(i = 0;i < await id["items"].length;i++)
             {
-                game_name_id = await ids["elements"][i]
-                document.getElementById(ids["elements"][i] + "_name").innerHTML = await resource[defaults]["Game_Name"][ids["elements"][i]]
-                document.getElementById(ids["elements"][i] + "_id").innerHTML = "ID: " + ids[ids["defines"][game_name_id]]
+                game_name = await id["items"][i]
+                document.getElementById(game_name + "_name").innerHTML = await resource[defaults]["Game_Name"][id["items"][i]]
+                document.getElementById(game_name + "_id").innerHTML = "ID: " + id["definitions"][game_name]["id"]
                 if(isSmartPhone() == true)
                 {
-                    document.getElementById("Copy_"+ids["elements"][i]).innerHTML = await resource[defaults]["Tap_to_Copy"]
+                    document.getElementById("Copy_"+id["items"][i]).innerHTML = await resource[defaults]["Tap_to_Copy"]
                 }
                 else
                 {
-                    document.getElementById("Copy_"+ids["elements"][i]).innerHTML = await resource[defaults]["Click_to_Copy"]
+                    document.getElementById("Copy_"+id["items"][i]).innerHTML = await resource[defaults]["Click_to_Copy"]
                 }
             }
             var idol_content = "";
@@ -182,155 +283,62 @@
             document.getElementById("title").innerHTML = document.title
         }
 
-        async function copyid(game_name)
-        {
-            const res_ids = await fetch("/HP/im@s/resource/game_id.json",{ cache: "no-cache" })
-            const res_lang = await fetch("/HP/im@s/resource/lang.json",{ cache: "no-cache" })
-            const ids = await res_ids.json()
-            const lang_json = await res_lang.json()
-            game_json_name = await ids["defines"][game_name]
-            game_id = await ids[game_json_name]
-            const lang = document.getElementById("lang").value
-            console.log(await ids[game_json_name])
-            navigator.clipboard.writeText(await ids[game_json_name])
-            document.getElementById("Copy_"+game_name).innerHTML = await lang_json[lang]["Copy_Success"]
-            await sleep(1500)
-            if(isSmartPhone() == true)
-            {
-                document.getElementById("Copy_"+game_name).innerHTML = await lang_json[lang]["Tap_to_Copy"]
-            }
-            else
-            {
-                document.getElementById("Copy_"+game_name).innerHTML = await lang_json[lang]["Click_to_Copy"]
-            }
-        }
-
-        async function lang_change()
-        {
-            const lang = document.getElementById("lang").value
-            const res = await fetch("/HP/im@s/resource/lang.json",{ cache: "no-cache"})
-            const resource = await res.json()
-            const res_ids = await fetch("/HP/im@s/resource/game_id.json",{ cache: "no-cache" })
-            const ids = await res_ids.json()
-            const res_idol = await fetch("/HP/im@s/resource/idols.json",{ cache: "no-cache" })
-            const idol = await res_idol.json()
-
-            document.getElementById("about_me").innerHTML = await resource[lang]["describe"]
-            document.getElementById("about_me_title").innerHTML = await resource[lang]["about_title_prefics"] + await resource[lang]["name"] + await resource[lang]["about_title_sufics"]
-
-            
-            
-            document.getElementById("idols_title").innerHTML = await resource[lang]["idols"]["head"]
-            for(i = 0; i < resource["idols"].length; i++)
-            {
-                idol_name = resource["idols"][i]
-                idol_group = idol[idol_name]["production_group"]
-                document.getElementById(idol_name+"_Name").innerHTML = await resource[lang]["idols"]["body"][idol_name]
-                document.getElementById(idol_name+"_Group").innerHTML = await resource[lang]["Group"][idol_group]
-            }
-            for(i = 0;i < await ids["elements"].length;i++)
-            {
-                var game_name = await ids["elements"][i]
-                document.getElementById(game_name+"_name").innerHTML = await resource[lang]["Game_Name"][game_name]
-                if(isSmartPhone() == true)
-                {
-                    document.getElementById("Copy_"+game_name).innerHTML = await resource[lang]["Tap_to_Copy"]
-                }
-                else
-                {
-                    document.getElementById("Copy_"+game_name).innerHTML = await resource[lang]["Click_to_Copy"]
-                }
-            }
-            for(i = 0;i < await resource["SNS"].length;i++)
-            {
-                document.getElementById("describe_"+resource["SNS"][i]).innerHTML = await resource[lang]["SNS_describe"][resource["SNS"][i]]
-                document.getElementById(resource["SNS"][i]).innerHTML = await resource[lang]["SNS_Name"][await resource["SNS"][i]]
-            }
-            document.getElementById("game_ids_index").innerHTML = await resource[lang]["game_ids"]
-            document.title = await resource[lang]["title_prefics"] + await resource[lang]["name"] + await resource[lang]["title_sufics"]
-            document.getElementById("title").innerHTML = document.title
-        }
-
         main()
 
         let count = 0;
-
+        const wait_delay = 200
         document.querySelector("#CGSS").addEventListener(event_touch_click, (e) =>
         {
-            if (!count) {
-                // タップの回数を+1
+            if (!count)
+            {
                 ++count;
-                // 500ミリ秒以内に2回目のタップがされればダブルタップと判定
-                setTimeout(function () {
-                count = 0;
-                }, 500);
-
-            // ダブルタップ
-            } else {
-                // 拡大をさせない
+                setTimeout(function () {count = 0;}, wait_delay);
+            }
+            else 
+            {
                 e.preventDefault();
-                // 処理を記述
-                // 回数をリセット
                 count = 0
                 copyid('CGSS')
             }
         });
         document.querySelector("#MLTD").addEventListener(event_touch_click, (e) =>
         {
-            if (!count) {
-                // タップの回数を+1
+            if (!count)
+            {
                 ++count;
-                // 500ミリ秒以内に2回目のタップがされればダブルタップと判定
-                setTimeout(function () {
-                count = 0;
-                }, 500);
-
-            // ダブルタップ
-            } else {
-                // 拡大をさせない
+                setTimeout(function () {count = 0;}, wait_delay);
+            }
+            else
+            {
                 e.preventDefault();
-                // 処理を記述
-                // 回数をリセット
                 count = 0
                 copyid('MLTD')
             }
         });
         document.querySelector("#SCSP").addEventListener(event_touch_click, (e) =>
         {
-            if (!count) {
-                // タップの回数を+1
+            if (!count)
+            {
                 ++count;
-                // 500ミリ秒以内に2回目のタップがされればダブルタップと判定
-                setTimeout(function () {
-                count = 0;
-                }, 500);
-
-            // ダブルタップ
-            } else {
-                // 拡大をさせない
+                setTimeout(function () {count = 0;}, wait_delay);
+            }
+            else
+            {
                 e.preventDefault();
-                // 処理を記述
-                // 回数をリセット
                 count = 0
                 copyid('SCSP')
             }
         });
         document.querySelector("#GK").addEventListener(event_touch_click, (e) =>
         {
-            if (!count) {
-                // タップの回数を+1
+            if (!count)
+            {
                 ++count;
-                // 500ミリ秒以内に2回目のタップがされればダブルタップと判定
-                setTimeout(function () {
-                count = 0;
-                }, 500);
-
-            // ダブルタップ
-            } else {
-                // 拡大をさせない
+                setTimeout(function () {count = 0;}, wait_delay);
+            }
+            else
+            {
                 e.preventDefault();
-                // 処理を記述
-                // 回数をリセット
                 count = 0
                 copyid('GK')
             }
@@ -344,13 +352,13 @@
             let nowDate  = nowTime.getDate();
             let nowHour = nowTime.getHours() + (9 + Math.floor(nowTime.getTimezoneOffset()/60));
             let nowMin  = nowTime.getMinutes() + nowTime.getTimezoneOffset() % 60;
-            let nowSec  = nowTime.getSeconds();
+            
             nowMin = nowMin.toString().padStart(2,"0")
-            nowSec = nowSec.toString().padStart(2,"0")
-            let msg = nowMonth + "/" + nowDate + " " + nowHour + ":" + nowMin + ":" + nowSec + " now (JST)";
+
+            let msg = nowMonth + "/" + nowDate + " " + nowHour + ":" + nowMin + " now in Japan";
             document.getElementById("JST").innerHTML = msg;
-            return [nowMonth, nowDate, nowHour, nowMin, nowSec]
         }
-        setInterval(clock_JST, 1000);
+
+        setInterval(clock_JST, 250);
     </script>
 </html>
