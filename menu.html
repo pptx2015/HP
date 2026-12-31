@@ -4,26 +4,17 @@
     <head>
         <meta charset="UTF-8">
         <title>おしながき</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="icon" href="/HP/resource/favicon.png">
         <link rel="stylesheet" href="/HP/resource/common.css">
-        <div>
-          <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0X321RZN7"></script>
-          <script>
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-F0X321RZN7');
-              console.log("A")
-          </script>
-        </div>
-        <script src="/HP/resource/fetch.js"></script>
+        <link rel="stylesheet" href="/HP/resource/common_sp.css">
         <style>
-            a#menu
+            #menu_page
             {
                 background-color: aquamarine;
-                border: solid 1px grey;
-                border-top: 0px;
+                border-right: 0px;
             }
+
             #directory
             {
                 background-color: beige;
@@ -31,7 +22,9 @@
         </style>
     </head>
     <body>
-        <div id="menu" style="display: inline;"></div>
+        <div id="header">
+            <div id="menu" class="menu"></div>
+        </div>
         <div id="main_content">
             <h1>
                 おしながき
@@ -41,7 +34,7 @@
             </div>
             <div style="padding-left: 15px;">
                 <a href="./index.html">TOPページ</a><br>
-                ┗━ <a href="./detail.html">中の人はこんな人</a><br>
+                ┗━ <a href="./detail_me.html">中の人はこんな人</a><br>
                 <a href="./build.html">サイトの更新情報</a><br>
                 ┗━ <a href="./log.html">やったことの記録</a><br>
                 <a href="./Note/">備忘録集</a><br>
@@ -52,14 +45,19 @@
                 <a href="./im@s/">P向けのページ</a><br>
             </div>
         </div>
-        <noscript>
-            <center>
+        <div id="footer" translate="no">
+          <noscript>
+            <br>
+            <br>
+            <div>
                 ここは、メニューバーなし！<br>
                 だっておしながきに全部載ってるんだもん
-                </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
-            </center>
-        </noscript>
-        <div id="footer" style="display: inline;"></div>
+            </div>
+            <div style="padding-top: 50px;">Copyrights 2027 pptx2015, All rights reserved.</div>
+          </noscript>
+          <div id="Copyrights"></div>
+        </div>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+        <script src="/HP/resource/fetch.js"></script>
     </body>
 </html>

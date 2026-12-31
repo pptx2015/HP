@@ -1,101 +1,88 @@
 <!DOCTYPE html>
 
 <html lang="ja-JP">
-    <head>
-        <meta charset="UTF-8">
-        <title>ようこそ</title>
-        <link rel="stylesheet" href="/HP/resource/common.css">
-        <link rel="icon" href="/HP/resource/favicon.png">
-        <div>
-          <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0X321RZN7"></script>
-          <script>
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-F0X321RZN7');
-              console.log("A")
-          </script>
+  <head>
+      <meta charset="UTF-8">
+      <title>ようこそ</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="/HP/resource/common.css">
+      <link rel="stylesheet" href="/HP/resource/common_sp.css">
+      <link rel="stylesheet" href="/HP/resource/common_mb.css">
+      <link rel="icon" href="/HP/resource/favicon.png">
+      <style>
+          #home
+          {
+              background-color: aquamarine;
+              border: solid 1px solid aquamarine;
+              
+              border-left-color:  gray;
+              border-right-color: gainsboro;
+              border-bottom: 2px;
+          }
+      </style>
+  </head>
+  <body>
+      <div id="header" translate="no">
+          <div id="Dev"></div>
+          <div id="menu" class="menu"></div>
+      </div>
+      <div id="main_content">
+        <h1 id="title">よおこそ</h1>
+        <div class="paragraph_main">
+          辺境の地へようこそ<br>
+          ようやっと縦長に対応しました<br>
         </div>
-        <script src="/HP/resource/fetch.js"></script>
-        <style>
+        <br>
+        <h3>サイトの制作主について</h3>
+        <div class="paragraph_main">
+          高校3年生で西の方在住<br>
+          一応の理系<br>
+        </div>
+        <br>
+        <h3>ひとこと</h3>
+        <div class="paragraph_main">
+          みんな個人サイト作ったほうがいい<br>
+          相互作用の大きいSNS抜け出して、発酵してみた方が面白いからやってほしい<br>
+        </div>
+        <br>
+        <h3>SNSのリンク</h3>
+        <div class="paragraph_main">
+          <a href="./link.html">ここから</a>どうぞ<br>
+        </div>
+      </div>
+      <div id="footer" translate="no">
+        <noscript>
+          <style>
             a#home
             {
                 background-color: aquamarine;
+                color: orangered;
                 border: solid 1px grey;
-                border-top: 0px;
-                margin-bottom: 3px gainsboro;
+                 border-top: 0px;
             }
-        </style>
-    </head>
-    <body>
-        <div id="menu" style="display: inline;">
-        </div>
-        <div id="main_content">
-          <h1>よおこそ</h1>
-          <div style="padding-left: 15px;">
-            <div>
-              <div style="padding-left: 10px;">
-                辺境の地へようこそ<br>
-                スマホを考えて作ってないのでPCで来られることを推奨<br>
-              </div>
-            </div>
-            <div style="padding-top: 15px;">
-              <h3>サイトの制作主について</h3>
-              <div style="padding-left: 10px; padding-top: 2px;">
-                高校3年生<br>
-                Duolingoで中国語と韓国語を交互に勉強中<br>
-                アイマスとニコニコとコーラが生きがい<br>
-                Pの皆さんは<a href="/HP/im@s/">こちらへ</a><br>
-                <span style="color: rgb(64, 144, 144);">もう少し細かいことは<a class="hidden_link" href="./detail.html">ここから</a></span>
-              </div>
-            </div>
-            <div style="padding-top: 15px;">
-              <h3>ひとこと</h3>
-              <div style="padding-left: 10px; padding-top: 2px;">
-                みんな個人サイト作ってくれ！<br>
-                くっそ楽しい！<br>
-              </div>
-            </div>
-            <br>
-            <div>
-              <h3>各種SNSのリンク</h3>
-              <div style="padding-left: 10px; padding-top: 2px;">
-                <a href="./link.html">ここから</a>どうぞ<br>
-                <span style="color: rgb(64, 144, 144);">各種とか言いながら2種類だけ...</span>
-              </div>
-            </div>
-          </div>
-          <div id="footer" style="display: inline;"></div>
-          <noscript>
-            <center>
-                <style>
-                    a#home
-                    {
-                        background-color: aquamarine;
-                        color: orangered;
-                        border: solid 1px grey;
-                        border-top: 0px;
-                    }
 
-                    a:hover#home
-                    {
-                        background-color: cornflowerblue;
-                        color: orange;
-                    }
-                </style>
-                以下は現代のJavaScriptが使えない人向けです<br>
-                勝手に使ってください<br>
-                <br>
-                <div>
-                    トップディレクトリ(pentees.github.io/HP/)配下のものたち<br>
-                    <a href="/HP/index.html" class="menu" id="home">サイトトップ</a>
-                    <a href="/HP/build.html" class="menu" id="build">変なところ</a>
-                    <a href="/HP/link.html" class="menu" id="link">SNSへのリンク</a>
-                    <a href="/HP/menu.html" class="menu" id="menu">よくわかんない他のやつら</a>
-                </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
-            </center>
+            a:hover#home
+            {
+                background-color: cornflowerblue;
+                color: orange;
+            }
+          </style>
+          以下は現代のJavaScriptが使えない人向けです<br>
+          <br>
+          Tips:古いブラウザではJavascriptを切った方が実は早いです<br>
+          <br>
+              <div>
+              トップディレクトリ(pentees.github.io/HP/)配下のものたち<br>
+              <a href="/HP/index.html" class="menu" id="home">サイトトップ</a>
+              <a href="/HP/build.html" class="menu" id="build">変なところ</a>
+              <a href="/HP/link.html" class="menu" id="link">SNSへのリンク</a>
+              <a href="/HP/menu.html" class="menu" id="menu">よくわかんない他のやつら</a>
+          </div>
+          <div style="padding-top: 50px;">Copyrights 2027 pptx2015, All rights reserved.</div>
         </noscript>
-        </div>
+        <div id="Copyrights"></div>
+      </div>
     </body>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+    <script src="/HP/resource/fetch.js"></script>
 </html>

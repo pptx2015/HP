@@ -3,31 +3,26 @@
 <html lang="ja-JP">
     <head>
         <title>ビルド情報</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/HP/resource/common.css">
+        <link rel="stylesheet" href="/HP/resource/common_sp.css">
         <link rel="icon" href="/HP/resource/favicon.png">
-        <div>
-          <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0X321RZN7"></script>
-          <script>
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-F0X321RZN7');
-              console.log("A")
-          </script>
-        </div>
-        <script src="/HP/resource/fetch.js"></script>
         <style>
-            a#build
+            #build
             {
                 background-color: aquamarine;
-                border: solid 1px grey;
-                border-top: 0px;
-                margin-bottom: 3px gainsboro;
+                border: solid 1px solid aquamarine;
+                
+                border-left-color:  gray;
+                border-right-color: gainsboro;
+                border-bottom: 2px;
             }
         </style>
     </head>
     <body>
-        <div id="menu" style="display: inline;"></div>
+        <div id="header" translate="no">
+            <div id="menu" class="menu"></div>
+        </div>
         <div id="main_content">
             <h1>サイトの情報</h1>
             <div style="padding-top: 10px; padding-left: 10px;">
@@ -48,8 +43,8 @@
                 過去の記録は<a href="./log.html">こちらから</a><br>
             </div>
         </div>
-        <noscript>
-            <center>
+        <div id="footer" translate="no">
+            <noscript>
                 <style>
                     a#build
                     {
@@ -95,9 +90,11 @@
                     <a href="./index.html" class="menu" id="build_top">本体</a>
                     <a href="./log.html" class="menu" id="build_log">更新履歴</a>
                 </div>
-                <div style="padding-top: 50px;">Copyrights 2026 pptx2061, All rights reserved.</div>
-            </center>
-        </noscript>
-        <div id="footer" style="display: inline;"></div>
+                <div class="Copyrights">Copyrights 2027 pptx2015, All rights reserved.</div>
+            </noscript>
+            <div class="Copyrights"></div>
+            <script async src="https://www.googletagmanager.com/gtm.js?id=G-WGLFVT8EKD"></script>
+            <script src="/HP/resource/fetch.js"></script>
+        </div>
     </body>
 </html>
