@@ -1,0 +1,37 @@
+{
+    "items":["CGSS", "MLTD", "SCSP", "GK"],
+    "definitions" :
+    {
+        "CGSS":
+        {
+            "name":"iDolm@ster_CGSS",
+            "id":"886996164"
+        },
+        "MLTD":
+        {
+            "name":"iDolm@ster_MLTD",
+            "id":"95QR7M4A"
+        }, 
+        "SCSP":
+        {
+            "name":"iDolm@ster_SCSP",
+            "id":"DWYRW8EAC"
+        }, 
+        "GK":
+        {
+            "name":"Hatsuboshi_iDolm@ster",
+            "id":"K73RJ5KB"
+        },
+
+        "BA_JP":
+        {
+            "name":"Blue_Archive_JP",
+            "id":"77970582"
+        },
+        "TK_JP":
+        {
+            "name":"Trickal_Revive_JP",
+            "id":"XXXXXXXX"
+        }
+    }
+}
